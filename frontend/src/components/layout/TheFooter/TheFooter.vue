@@ -3,9 +3,7 @@ import BrandLogo from '@/components/common/BrandLogo.vue'
 
 const COPY = {
     tagline: 'Клинический тренажёр для будущих врачей.',
-    copyright: '© 2026 МедМентор RAG',
-    termsLink: 'Условия использования',
-    privacyLink: 'Конфиденциальность',
+    copyright: '2026 МедМентор RAG',
 } as const
 
 export type FooterVariant = 'public' | 'app' | 'error'
@@ -39,16 +37,6 @@ defineProps<Props>()
                 class="flex flex-wrap items-center justify-between gap-[1.6rem] border-t border-[rgb(159_198_194/0.2)] pt-[2.8rem] font-mono text-[1.2rem] tracking-[0.04em] text-[rgb(234_244_243/0.5)]"
             >
                 <div>{{ COPY.copyright }}</div>
-                <div class="flex gap-8">
-                    <a
-                        href="#"
-                        class="transition-colors hover:text-(--color-mint)"
-                    >{{ COPY.termsLink }}</a>
-                    <a
-                        href="#"
-                        class="transition-colors hover:text-(--color-mint)"
-                    >{{ COPY.privacyLink }}</a>
-                </div>
             </div>
         </div>
     </footer>

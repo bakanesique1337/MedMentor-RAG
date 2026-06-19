@@ -2,7 +2,7 @@
 const COPY = {
     patientInitials: 'ПИ',
     category: 'Кардиология',
-    patientName: 'Пётр Иванов',
+    patientName: 'П. И.',
     patientAge: '54 л.',
     patientSex: 'муж.',
     caseTitle: 'Давящая загрудинная боль с иррадиацией в руку',
@@ -30,7 +30,7 @@ const COPY = {
 
         <!-- Main case card -->
         <div
-            class="absolute left-1/2 top-24 z-3 flex w-[min(36rem,92%)] -translate-x-1/2 rotate-[-1deg] flex-col rounded-[1.4rem] border border-[color:var(--color-line)] bg-white p-[1.8rem] shadow-[0_40px_80px_-24px_rgb(10_31_31_/_0.22),0_12px_28px_-14px_rgb(10_31_31_/_0.12)]"
+            class="absolute left-1/2 top-24 z-3 flex w-[min(36rem,92%)] -translate-x-1/2 -rotate-1 flex-col rounded-lg border border-(--color-line) bg-white p-[1.8rem] shadow-[0_40px_80px_-24px_rgb(10_31_31/0.22),0_12px_28px_-14px_rgb(10_31_31/0.12)]"
         >
             <div class="mb-[1.4rem] flex items-center gap-[1.2rem]">
                 <div
@@ -57,14 +57,14 @@ const COPY = {
             >
                 {{ COPY.caseTitle }}
             </div>
-            <div class="mb-[1.4rem] text-[1.25rem] leading-[1.5] text-text-secondary">
+            <div class="mb-[1.4rem] text-[1.25rem] leading-normal text-text-secondary">
                 {{ COPY.caseBrief }}
             </div>
             <div
-                class="flex items-center justify-between gap-[0.8rem] border-t border-[color:var(--color-line)] pt-[1.2rem]"
+                class="flex items-center justify-between gap-[0.8rem] border-t border-(--color-line) pt-[1.2rem]"
             >
                 <span
-                    class="inline-flex items-center gap-[0.6rem] rounded-[0.4rem] bg-[color:var(--color-rose-soft)] px-[0.8rem] py-[0.3rem] text-eyebrow-sm text-[color:var(--color-rose-text)]"
+                    class="inline-flex items-center gap-[0.6rem] rounded-[0.4rem] bg-(--color-rose-soft) px-[0.8rem] py-[0.3rem] text-eyebrow-sm text-(--color-rose-text)"
                 >
                     <span class="flex gap-[0.2rem]">
                         <span class="h-[0.4rem] w-[0.4rem] rounded-[0.1rem] bg-current"/>
@@ -93,7 +93,7 @@ const COPY = {
 
         <!-- Catalog chip -->
         <div
-            class="absolute left-[1rem] top-[1.4rem] z-[4] inline-flex rotate-[-4deg] items-center gap-[0.8rem] rounded-full border border-[color:var(--color-line)] bg-white px-[1.4rem] py-[0.8rem] text-eyebrow-sm text-brand shadow-[0_12px_28px_-12px_rgb(10_31_31_/_0.18)]"
+            class="absolute left-4 top-[1.4rem] z-4 inline-flex rotate-[-4deg] items-center gap-[0.8rem] rounded-full border border-(--color-line) bg-white px-[1.4rem] py-[0.8rem] text-eyebrow-sm text-brand shadow-[0_12px_28px_-12px_rgb(10_31_31/0.18)]"
         >
             <span class="h-[0.6rem] w-[0.6rem] rounded-full bg-brand anim-blink"/>
             {{ COPY.catalogChip }}
@@ -101,22 +101,22 @@ const COPY = {
 
         <!-- Score sticker -->
         <div
-            class="absolute bottom-[2rem] right-[2rem] z-[4] w-[20rem] rotate-[3deg] rounded-[1.4rem] bg-[color:var(--color-ink)] px-[1.8rem] py-[1.4rem] text-[color:var(--color-dark-ink)] shadow-float"
+            class="absolute bottom-8 right-8 z-4 w-[20rem] rotate-3 rounded-lg bg-(--color-ink) px-[1.8rem] py-[1.4rem] text-dark-ink shadow-float"
         >
             <div
-                class="mb-[0.6rem] font-mono text-[0.95rem] font-semibold uppercase tracking-[0.16em] text-[color:rgb(234_244_243_/_0.65)]"
+                class="mb-[0.6rem] font-mono text-[0.95rem] font-semibold uppercase tracking-[0.16em] text-[rgb(234_244_243/0.65)]"
             >
                 {{ COPY.scoreEyebrow }}
             </div>
             <div class="mb-[0.8rem] flex items-baseline gap-[0.8rem]">
-                <span class="font-serif text-[3.6rem] font-medium leading-none text-[color:var(--color-mint)]">{{
+                <span class="font-serif text-[3.6rem] font-medium leading-none text-(--color-mint)">{{
                     COPY.scoreValue
                 }}</span>
-                <span class="text-[1.2rem] text-[color:rgb(234_244_243_/_0.55)]">{{ COPY.scoreOutOf }}</span>
+                <span class="text-[1.2rem] text-[rgb(234_244_243/0.55)]">{{ COPY.scoreOutOf }}</span>
             </div>
-            <div class="h-[0.4rem] overflow-hidden rounded-[0.2rem] bg-[color:rgb(159_198_194_/_0.2)]">
+            <div class="h-[0.4rem] overflow-hidden rounded-[0.2rem] bg-[rgb(159_198_194/0.2)]">
                 <div
-                    class="h-full bg-[color:var(--color-mint)]"
+                    class="h-full bg-(--color-mint)"
                     style="width: 88%;"
                 />
             </div>

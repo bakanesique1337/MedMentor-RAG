@@ -8,7 +8,7 @@ const COPY = {
     titleAccent: 'клиническое',
     titleTail: 'мышление',
     titleSubline: 'на виртуальных пациентах.',
-    subtitle: 'МедМентор RAG — тренажёр, где вы ведёте живой диалог с пациентом на русском, назначаете обследования и ставите диагноз. Система сверяет каждый ход с актуальными клиническими гайдлайнами.',
+    subtitle: 'МедМентор RAG — тренажёр, где вы ведёте живой диалог с пациентом и ставите диагноз. Система сверяет каждый ход с актуальными клиническими гайдлайнами.',
     ctaAuthenticated: 'Начать задачу',
     ctaUnauthenticated: 'Войти в аккаунт',
 } as const
@@ -31,7 +31,7 @@ function handleCta(): void {
 <template>
     <section class="relative overflow-hidden pb-40 pt-16">
         <div
-            class="absolute inset-0"
+            class="absolute inset-0 h-dvh"
             style="background: linear-gradient(180deg, var(--color-cream-warm) 0%, var(--color-bg) 78%);"
             aria-hidden="true"
         />
