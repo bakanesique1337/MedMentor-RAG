@@ -2,7 +2,6 @@
 import BrandLogo from '@/components/common/BrandLogo.vue'
 
 const COPY = {
-    tagline: 'Клинический тренажёр для будущих врачей.',
     copyright: '2026 МедМентор RAG',
 } as const
 
@@ -27,9 +26,6 @@ defineProps<Props>()
                         variant="dark"
                         :size="28"
                     />
-                    <p class="mt-[1.6rem] text-[1.35rem] leading-[1.6]">
-                        {{ COPY.tagline }}
-                    </p>
                 </div>
             </div>
 
